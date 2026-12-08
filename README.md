@@ -1,7 +1,7 @@
-SafeWay
+# SafeWay
 
-SafeWay ist eine Website über sichere Heimwege für Jugendliche in Österreich.
-Sie richtet sich an Jugendliche, die mit Freunden unterwegs sind, Partys besuchen oder abends länger draußen bleiben.
-Die Website soll dabei helfen, verschiedene Möglichkeiten zu finden, um sicher nach Hause zu kommen.
-Geplant sind Informationen über öffentliche Verkehrsmittel, die nächstgelegenen Haltestellen und ungefähre Taxikosten.
-Außerdem werden wichtige Notfallnummern für Österreich übersichtlich dargestellt.
+SafeWay ist eine Informationswebsite für Jugendliche in Österreich, die ihnen helfen soll, nach Partys oder Treffen mit Freunden sicher nach Hause zu kommen.
+Sie bietet Informationen über öffentliche Verkehrsmittel, nahegelegene Haltestellen, ungefähre Taxikosten und wichtige Notfallnummern.
+
+- [Written pitch deck](pitch-deck/pitch-deck.md)
+- [Git commands cheat sheet](misc-docs/git-cheat-sheet.md)
